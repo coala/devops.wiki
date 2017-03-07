@@ -1,0 +1,41 @@
+nginx
+-----
+
+nginx is solar's web server endpoint. nginx is responsible for:
+
+* coala.io short links. Configured on https://github.com/coala/devops/blob/master/nginx/nginx.conf.d/coala.io.conf[coala.io.conf]
+* Reverse proxy for various web services (like https://github.com/coala/devops/blob/master/nginx/nginx.conf.d/blog.coala.io.conf[blog.coala.io] and https://github.com/coala/devops/blob/master/nginx/nginx.conf.d/webservices.coala.io.conf[webservices.coala.io])
+* Default web page for direct access without hostname or http://solar.coala.io
+
+The SSL certificate isn't hosted on solar, the SSL certificate we're using is provided by https://www.cloudflare.com[CloudFlare].
+
+We're using the official https://hub.docker.com/_/nginx/[nginx docker image].
+
+landing
+-------
+
+landing is the backend API for coala.io. It's responsible for:
+
+* Generating the list of contributors in JSON format.
+* Generating the list of bears in JSON format.
+* Run coala on the container and return the result in JSON format.
+
+All of these features/API calls are used for the https://coala.io[coala.io] website.
+
+To ensure maximum uptime and stability, landing is scaled to 3 containers and it's load balanced with https://github.com/docker/dockercloud-haproxy[docker cloud's haproxy image]. The problem with docker cloud's haproxy is the fact it requires access to docker.sock which is pretty dangerous, to ensure no modifications can be made https://github.com/coala/devops/blob/master/landing/docker-compose.yml#L13[we've mounted it read-only]. If you have better suggestions that doesn't require docker.sock to be mounted, please tell us on https://gitter.im/coala/devops[gitter]
+
+The Dockerfile for this is located inside the https://gitlab.com/coala/landing[webservices GitLab repository].
+
+venus
+-----
+
+venus is the blog aggregator page, it does this by fetching RSS feeds and generating a static page from the results. We're using http://www.intertwingly.net/code/venus/[planet-venus] which looks like a successor of the original http://www.planetplanet.org/[planetplanet]. It is used over the original due to issues with HTTPS and GitHub Pages.
+
+The Dockerfile for this is located inside https://github.com/yukiisbored/planet-venus-docker[yuki's planet-venus-docker repository].
+
+mumble
+------
+
+Like the name suggest, this is coala's official mumble server. It is rarely used. The current setup of it is rather simple.
+
+We're using https://hub.docker.com/r/bddenhartog/alpine-murmur/[bddenhartog's alpine-murmur] image.
