@@ -1,0 +1,23 @@
+Specifications
+--------------
+
+* *Host*: DigitalOcean
+* *OS*: Ubuntu LTS (currently 16.04.2)
+* *RAM*: 1 GB
+* *Swap*: 4 GB (swapfile)
+
+sysctl config
+-------------
+
+Currently, our sysctl configuration is pretty basic. We're still considering some improvements for it in the future. If you have any suggestions feel free to hit us on https://gitter.im/coala/devops[gitter]
+
+[source]
+----
+vm.swappiness = 10
+vm.vfs_cache_pressure = 50
+----
+
+Notes
+-----
+
+All of our services are containerized with Docker. Currently, the only thing that isn't containerized is https://gitlab.com/coala/cobot[our gitter bot] until https://gitlab.com/coala/cobot/merge_requests/49[the Docker Image MR] for it is merged.
