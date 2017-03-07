@@ -21,3 +21,5 @@ Notes
 -----
 
 All of our services are containerized with Docker. Currently, the only thing that isn't containerized is https://gitlab.com/coala/cobot[our gitter bot] until https://gitlab.com/coala/cobot/merge_requests/49[the Docker Image MR] for it is merged.
+
+For SSH, we've disabled Root and Password logins. Fail2Ban has been added to prevent flood or DoS attacks on our SSH server. 
