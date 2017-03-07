@@ -2,3 +2,4 @@ Welcome to coala's devops Wiki for all of your required information about our se
 
 * https://github.com/coala/devops/wiki/FAQ[FAQ] for all of your questions.
 * https://github.com/coala/devops/wiki/Server-Information[Server Information] for technical specifications and various information about our server.
+* https://github.com/coala/devops/wiki/Services[Services] for information regarding the services that are provided on solar.
