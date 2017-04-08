@@ -43,7 +43,7 @@ We're using https://hub.docker.com/r/bddenhartog/alpine-murmur/[bddenhartog's al
 tinder
 ------
 
-Not related to the popular dating site [tinder](https://gotinder.com), this is an instance of [gsoc-eval](https://github.com/mhils/gsoc-eval) used by GSoC mentors to evaluate proposals efficiently.
+Not related to the popular dating site https://gotinder.com[tinder], this is an instance of https://github.com/mhils/gsoc-eval[gsoc-eval] used by GSoC mentors to evaluate proposals efficiently.
 
 mailman
 -------
