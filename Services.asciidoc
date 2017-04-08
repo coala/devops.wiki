@@ -39,3 +39,13 @@ mumble
 Like the name suggest, this is coala's official mumble server. It is rarely used. The current setup of it is rather simple.
 
 We're using https://hub.docker.com/r/bddenhartog/alpine-murmur/[bddenhartog's alpine-murmur] image.
+
+tinder
+------
+
+Not related to the popular dating site [tinder](https://gotinder.com), this is an instance of [gsoc-eval](https://github.com/mhils/gsoc-eval) used by GSoC mentors to evaluate proposals efficiently.
+
+mailman
+-------
+
+Another instance of mailman 2. Originally it was made for GSoC but due to emails keeping going into the spam box, we're using Mailchimp for now.
