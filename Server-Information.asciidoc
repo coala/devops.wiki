@@ -20,6 +20,6 @@ vm.vfs_cache_pressure = 50
 Notes
 -----
 
-All of our services are containerized with Docker. Currently, the only thing that isn't containerized is https://gitlab.com/coala/cobot[our gitter bot] until https://gitlab.com/coala/cobot/merge_requests/49[the Docker Image MR] for it is merged.
+All of the services hosted on solar are running inside a docker container and used the images that are provided on upstream, except for landing due to security issues and cobot for the lack of an upstream image.
 
 For SSH, we've disabled Root and Password logins. Fail2Ban has been added to prevent flood or DoS attacks on our SSH server. 
