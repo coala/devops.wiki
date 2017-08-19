@@ -33,19 +33,7 @@ venus is the blog aggregator page, it does this by fetching RSS feeds and genera
 
 The Dockerfile for this is located inside https://github.com/yukiisbored/planet-venus-docker[yuki's planet-venus-docker repository].
 
-mumble
+corobo
 ------
 
-Like the name suggest, this is coala's official mumble server. It is rarely used. The current setup of it is rather simple.
-
-We're using https://hub.docker.com/r/bddenhartog/alpine-murmur/[bddenhartog's alpine-murmur] image.
-
-tinder
-------
-
-Not related to the popular dating site https://gotinder.com[tinder], this is an instance of https://github.com/mhils/gsoc-eval[gsoc-eval] used by GSoC mentors to evaluate proposals efficiently.
-
-mailman
--------
-
-Another instance of mailman 2. Originally it was made for GSoC but due to emails keeping going into the spam box, we're using Mailchimp for now.
+corobo is the chatops bot which is in the middle of coala development process. we can't afford it to be down. It's programmed by Meet Mangukiya[https://github.com/meetmangukiya] as his GSoC 2017 project. It uses the errbot framework with plugins built on top of it.
