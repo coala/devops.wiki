@@ -7,7 +7,7 @@ nginx is solar's web server endpoint. nginx is responsible for:
 * Reverse proxy for various web services (like https://github.com/coala/devops/blob/master/nginx/nginx.conf.d/blog.coala.io.conf[blog.coala.io] and https://github.com/coala/devops/blob/master/nginx/nginx.conf.d/webservices.coala.io.conf[webservices.coala.io])
 * Default web page for direct access without hostname or http://solar.coala.io
 
-The SSL certificate isn't hosted on solar, the SSL certificate we're using is provided by https://www.cloudflare.com[CloudFlare].
+The Wildcard SSL certificate used on solar is provided by https://www.alphassl.com/[AlphaSSL].
 
 We're using the official https://hub.docker.com/_/nginx/[nginx docker image].
 
